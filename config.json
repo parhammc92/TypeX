@@ -1,0 +1,45 @@
+{
+  "app": {
+    "name": "TypeX",
+    "title": "TypeX - Smart Keyboard Assistant",
+    "version": "0.2.0",
+    "language": "fa"
+  },
+  "window": {
+    "geometry": "900x680",
+    "min_size": [700, 500],
+    "theme": "clam",
+    "colors": {
+      "background": "#111318",
+      "panel": "#191d26",
+      "input": "#222733",
+      "text": "#ffffff",
+      "muted": "#999999",
+      "accent": "#55d6a7",
+      "button": "#30394a",
+      "button_active": "#46536b"
+    }
+  },
+  "features": {
+    "autocorrect": true,
+    "layout_detection": true,
+    "spell_check": true,
+    "suggestions": true,
+    "rtl": true
+  },
+  "paths": {
+    "persian_dictionary": "dictionaries/persian.json",
+    "english_dictionary": "dictionaries/english.json",
+    "native_library": "build/libtypex.so"
+  },
+  "limits": {
+    "suggestion_limit": 3,
+    "autocorrect_min_ratio": 0.75,
+    "short_word_autocorrect_min_length": 3,
+    "suggestion_min_ratio": 0.6
+  },
+  "layout_detection": {
+    "min_word_length": 2,
+    "preserve_whitespace": true
+  }
+}

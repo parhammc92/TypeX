@@ -1,0 +1,11 @@
+# TypeX runs on the Python standard library only (tkinter, json, ctypes, ...).
+# No third-party package is required at runtime.
+#
+# Development / testing (optional):
+#   pip install pytest
+#
+# Native assembly engine (optional but used by core/native_engine.py):
+#   - Linux x86-64: nasm + gcc  (see build.sh)
+#   - Other OS/arch: build an equivalent shared library or let import fail
+#     with a clear message; the rest of TypeX still works without it.
+# Python: 3.10+ (tested with 3.15)
